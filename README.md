@@ -198,7 +198,7 @@ query = "SELECT * FROM usuarios WHERE username = ? AND password_hash = ?"
 cursor.execute(query, (usuario, senha_hash))
 ```
 
-Com isso, os valores enviados são tratados como dados e não como parte do comando SQL. A senha também deixa de ser comparada em texto puro. Para fins didáticos o exemplo usa SHA-256; em uma aplicação real, o recomendado é usar um algoritmo próprio para senhas, como **bcrypt**, **scrypt** ou **Argon2**, com salt.
+Com isso, os valores enviados são tratados como dados e não como parte do comando SQL. A senha também deixa de ser comparada em texto puro. Para fins didáticos, o exemplo usa SHA-256; em uma aplicação real, o recomendado é usar um algoritmo próprio para senhas, como **bcrypt**, **scrypt** ou **Argon2**, com salt.
 
 > 🧪 **Testes em ambiente de estudo:** o teste de análise e revalidação foi feito no próprio código do projeto e a simulação de servidor no Hermes aconteceu em um laboratório isolado, sem alvo real. O objetivo é aprender a investigar e corrigir falhas com segurança.
 
@@ -313,13 +313,13 @@ O teste foi uma simulação em um laboratório isolado, sem servidor real: o cen
 
 ![Hermes pergunta se o foco é a configuração geral ou um serviço específico](prints/17-teste-skill-04-pergunta-foco.png)
 
-**Cenário do serviço SSH e tentativas de login falhas**
+**Cenário do serviço SSH e tentativas de login malsucedidas**
 
 ![Descrição do serviço SSH com tentativas de login falhando](prints/18-teste-skill-05-servico.png)
 
 **Hermes explica o risco e propõe uma verificação somente leitura**
 
-![Hermes explica que tentativas falhas não confirmam vulnerabilidade e sugere sshd -T](prints/19-teste-skill-06-risco.png)
+![Hermes explica que tentativas de login malsucedidas não confirmam vulnerabilidade e sugere sshd -T](prints/19-teste-skill-06-risco.png)
 
 ---
 
